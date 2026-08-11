@@ -16,10 +16,8 @@ export default function AppNavigation() {
           contentStyle: { backgroundColor: theme.section },
         }}
       >
-        <Stack.Screen name="index" />
+        <Stack.Screen name="(tabs)" />
         <Stack.Screen name="onboarding" options={{ gestureEnabled: false, animation: 'fade' }} />
-        <Stack.Screen name="search" options={{ presentation: 'modal' }} />
-        <Stack.Screen name="library" />
         <Stack.Screen name="routines" />
         <Stack.Screen name="settings" />
         <Stack.Screen name="tasks" />
